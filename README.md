@@ -1,2 +1,4 @@
 # kartik-demo
-first
+This is my first Git Repos.
+Author-kartik junare
+
